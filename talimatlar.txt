@@ -1,0 +1,8 @@
+Klasörü masa üstüne çıkar
+terminal ile klasöre gidin
+ptyhon harita_sunucu.py yaz
+Googleı aç
+http://127.0.0.1:5000/ yaz
+yeni terminal aç
+klasöre git
+python hayalet_dron.py yaz
